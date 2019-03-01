@@ -8,7 +8,7 @@ This mod comes with a playable demo which can be found on the [releases](https:/
 Video demonstration: https://www.youtube.com/watch?v=aNkuvgqeHVQ
 
 ## Functions
-* [CAU_animate_fnc_add]()
-* [CAU_animate_fnc_addGlobal]()
-* [CAU_animate_fnc_remove]()
-* [CAU_animate_fnc_removeGlobal]()
+* [CAU_animate_fnc_add](https://github.com/ConnorAU/A3AnimatePAA/wiki/CAU_animate_fnc_add)
+* [CAU_animate_fnc_addGlobal](https://github.com/ConnorAU/A3AnimatePAA/wiki/CAU_animate_fnc_addGlobal)
+* [CAU_animate_fnc_remove](https://github.com/ConnorAU/A3AnimatePAA/wiki/CAU_animate_fnc_remove)
+* [CAU_animate_fnc_removeGlobal](https://github.com/ConnorAU/A3AnimatePAA/wiki/CAU_animate_fnc_removeGlobal)
